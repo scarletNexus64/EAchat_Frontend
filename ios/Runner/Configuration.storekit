@@ -1,0 +1,209 @@
+{
+  "identifier" : "6A7B9D8E-1234-5678-90AB-CDEF12345678",
+  "nonRenewingSubscriptions" : [
+    
+  ],
+  "products" : [
+    {
+      "displayPrice" : "8.99",
+      "familyShareable" : false,
+      "internalID" : "6448127301",
+      "localizations" : [
+        {
+          "description" : "Pour vendeurs actifs avec bonne note",
+          "displayName" : "Certification Growth",
+          "locale" : "fr"
+        },
+        {
+          "description" : "For active sellers with good rating",
+          "displayName" : "Growth Certification",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "CERTIFICATION_ECO",
+      "referenceName" : "Certification Growth",
+      "type" : "NonConsumable"
+    },
+    {
+      "displayPrice" : "22.49",
+      "familyShareable" : false,
+      "internalID" : "6448127302",
+      "localizations" : [
+        {
+          "description" : "Boutique professionnelle reconnue",
+          "displayName" : "Certification Business",
+          "locale" : "fr"
+        },
+        {
+          "description" : "Recognized professional shop",
+          "displayName" : "Business Certification",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "CERTIFICATION_CLASSIC",
+      "referenceName" : "Certification Business",
+      "type" : "NonConsumable"
+    },
+    {
+      "displayPrice" : "59.99",
+      "familyShareable" : false,
+      "internalID" : "6448127303",
+      "localizations" : [
+        {
+          "description" : "Certification VIP pour votre boutique",
+          "displayName" : "Certification VIP",
+          "locale" : "fr"
+        },
+        {
+          "description" : "VIP Certification for your shop",
+          "displayName" : "VIP Certification",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "CERTIFICATION_VIP",
+      "referenceName" : "Certification VIP",
+      "type" : "NonConsumable"
+    },
+    {
+      "displayPrice" : "2.99",
+      "familyShareable" : false,
+      "internalID" : "6448127312",
+      "localizations" : [
+        {
+          "description" : "1 GB d'espace de stockage - Pour débuter tranquillement",
+          "displayName" : "Pack Starter - 1 GB",
+          "locale" : "fr"
+        },
+        {
+          "description" : "1 GB of storage space - To start quietly",
+          "displayName" : "Starter Pack - 1 GB",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "STORAGE_L",
+      "referenceName" : "Pack Starter",
+      "type" : "NonConsumable"
+    },
+    {
+      "displayPrice" : "4.49",
+      "familyShareable" : false,
+      "internalID" : "6448127313",
+      "localizations" : [
+        {
+          "description" : "2 GB d'espace de stockage - Pour accompagner la croissance",
+          "displayName" : "Pack Growth - 2 GB",
+          "locale" : "fr"
+        },
+        {
+          "description" : "2 GB of storage space - To support growth",
+          "displayName" : "Growth Pack - 2 GB",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "STORAGE_M",
+      "referenceName" : "Pack Growth",
+      "type" : "NonConsumable"
+    },
+    {
+      "displayPrice" : "5.99",
+      "familyShareable" : false,
+      "internalID" : "6448127314",
+      "localizations" : [
+        {
+          "description" : "5 GB d'espace de stockage - Pour les utilisateurs réguliers",
+          "displayName" : "Pack Pro - 5 GB",
+          "locale" : "fr"
+        },
+        {
+          "description" : "5 GB of storage space - For regular users",
+          "displayName" : "Pro Pack - 5 GB",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "STORAGE_S",
+      "referenceName" : "Pack Pro",
+      "type" : "NonConsumable"
+    },
+    {
+      "displayPrice" : "13.49",
+      "familyShareable" : false,
+      "internalID" : "6448127315",
+      "localizations" : [
+        {
+          "description" : "10 GB d'espace de stockage - Pour les gros vendeurs ou boutiques avancées",
+          "displayName" : "Pack Elite - 10 GB",
+          "locale" : "fr"
+        },
+        {
+          "description" : "10 GB of storage space - For large sellers or advanced shops",
+          "displayName" : "Elite Pack - 10 GB",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "STORAGE_ELITE",
+      "referenceName" : "Pack Elite",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_applicationInternalID" : "6448127300",
+    "_developerTeamID" : "9JA89DCFRQ",
+    "_lastSynchronizedDate" : 735234567.89012,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Load Products"
+      },
+      {
+        "current" : null,
+        "enabled" : true,
+        "name" : "Purchase"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Verification"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Store Sync"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Subscription Status"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Transaction"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Manage Subscriptions Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Refund Request Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Offer Code Redeem Sheet"
+      }
+    ]
+  },
+  "subscriptions" : [
+    
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}

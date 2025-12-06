@@ -1,0 +1,78 @@
+{
+  "fr": {
+    "help_category_account_verification": "Vérification de compte et coupons",
+    "help_item_verify_account": "Comment vérifier votre compte",
+    "help_item_get_free_coupons": "Obtenir des codes de coupon gratuits",
+    "help_item_store_verification": "Vérification en magasin physique",
+    "help_item_website_verification": "Processus de vérification sur le site web",
+    "help_item_verification_benefits": "Avantages des comptes vérifiés",
+    
+    "help_category_free_features": "Fonctionnalités et avantages gratuits",
+    "help_item_understanding_coupons": "Comprendre les coupons gratuits",
+    "help_item_storage_benefits": "Avantages des packs de stockage",
+    "help_item_certification_advantages": "Avantages de la certification",
+    "help_item_boost_explained": "Fonctionnalités de boost expliquées",
+    "help_item_no_payment_required": "Aucun paiement requis",
+    
+    "help_item_verification_errors": "Erreurs de vérification",
+    
+    "faq_question_free_coupons": "Comment obtenir des codes de coupon gratuits ?",
+    "faq_answer_free_coupons": "Les codes de coupon sont obtenus gratuitement via la vérification du compte sur notre site web ou dans les magasins partenaires physiques. Aucun paiement n'est requis.",
+    
+    "faq_question_no_payment": "Y a-t-il des paiements requis dans l'application ?",
+    "faq_answer_no_payment": "Non, Estuaire Achat Market ne nécessite aucun paiement. Toutes les fonctionnalités sont soit librement accessibles, soit débloquées via des coupons de vérification gratuits.",
+    
+    "faq_question_verification": "Quel est le processus de vérification ?",
+    "faq_answer_verification": "Vous pouvez vérifier votre compte sur notre site officiel ou visiter un lieu partenaire physique. Le processus est totalement gratuit et donne accès aux fonctionnalités améliorées.",
+    
+    "faq_question_verified_benefits": "Quels avantages obtiennent les comptes vérifiés ?",
+    "faq_answer_verified_benefits": "Les comptes vérifiés reçoivent des codes de coupon gratuits pour les packs de stockage, les certifications et les boosts. Ceux-ci améliorent votre expérience marketplace sans aucun coût.",
+    
+    "faq_question_no_transactions": "Les transactions sont-elles traitées via l'application ?",
+    "faq_answer_no_transactions": "Non, toutes les transactions se font en dehors de l'application directement entre acheteurs et vendeurs. Estuaire Achat Market est une plateforme gratuite pour connecter les utilisateurs.",
+    
+    "terms_payments_subscriptions_content": "Estuaire Achat Market n'offre pas d'achats intégrés. Toutes les fonctionnalités sont gratuites ou débloquées via notre système de coupons de vérification gratuits. Aucun paiement n'est traité dans l'application.",
+    
+    "privacy_data_collection_content": "Nous collectons les informations minimales nécessaires à la vérification du compte : votre nom, email et l'emplacement du magasin physique (le cas échéant) à des fins de vérification uniquement. Aucune information de paiement n'est collectée via l'application.",
+    
+    "privacy_data_usage_content": "Vos informations sont utilisées uniquement pour la vérification du compte, la vérification du magasin et l'octroi d'accès aux fonctionnalités gratuites via notre système de coupons. Nous ne vendons ni ne monétisons vos données."
+  },
+  "en": {
+    "help_category_account_verification": "Account Verification & Coupons",
+    "help_item_verify_account": "How to verify your account",
+    "help_item_get_free_coupons": "Getting free coupon codes",
+    "help_item_store_verification": "Verification at physical stores",
+    "help_item_website_verification": "Website verification process",
+    "help_item_verification_benefits": "Benefits of verified accounts",
+    
+    "help_category_free_features": "Free Features & Benefits",
+    "help_item_understanding_coupons": "Understanding free coupons",
+    "help_item_storage_benefits": "Storage pack benefits",
+    "help_item_certification_advantages": "Certification advantages",
+    "help_item_boost_explained": "Boost features explained",
+    "help_item_no_payment_required": "No payment required",
+    
+    "help_item_verification_errors": "Verification errors",
+    
+    "faq_question_free_coupons": "How do I get free coupon codes?",
+    "faq_answer_free_coupons": "Coupon codes are obtained completely free through account verification on our website or at physical partner stores. No payment is required.",
+    
+    "faq_question_no_payment": "Is there any payment required in the app?",
+    "faq_answer_no_payment": "No, Estuaire Achat Market does not require any payments. All features are either freely accessible or unlocked through free verification coupons.",
+    
+    "faq_question_verification": "What is the verification process?",
+    "faq_answer_verification": "You can verify your account on our official website or visit a physical partner location. The process is completely free and grants access to enhanced features.",
+    
+    "faq_question_verified_benefits": "What benefits do verified accounts get?",
+    "faq_answer_verified_benefits": "Verified accounts receive free coupon codes for storage packs, certifications, and boosts. These enhance your marketplace experience at no cost.",
+    
+    "faq_question_no_transactions": "Are transactions processed through the app?",
+    "faq_answer_no_transactions": "No, all transactions occur outside the app directly between buyers and sellers. Estuaire Achat Market is a free platform for connecting users.",
+    
+    "terms_payments_subscriptions_content": "Estuaire Achat Market does not offer in-app purchases. All features are either free or unlocked through our free verification coupon system. No payments are processed within the app.",
+    
+    "privacy_data_collection_content": "We collect minimal information necessary for account verification: your name, email, and physical store location (if applicable) for verification purposes only. No payment information is collected through the app.",
+    
+    "privacy_data_usage_content": "Your information is used solely for account verification, store verification, and granting access to free features through our coupon system. We do not sell or monetize your data."
+  }
+}

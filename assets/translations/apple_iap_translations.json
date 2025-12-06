@@ -1,0 +1,16 @@
+{
+  "fr": {
+    "iap_not_available": "Les achats intégrés ne sont pas disponibles",
+    "product_not_found": "Produit non trouvé",
+    "purchase_failed": "Échec de l'achat",
+    "purchase_successful": "Achat effectué avec succès",
+    "success": "Succès"
+  },
+  "en": {
+    "iap_not_available": "In-App Purchases are not available",
+    "product_not_found": "Product not found", 
+    "purchase_failed": "Purchase failed",
+    "purchase_successful": "Purchase completed successfully",
+    "success": "Success"
+  }
+}

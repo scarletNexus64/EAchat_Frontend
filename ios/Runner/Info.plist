@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>CADisableMinimumFrameDurationOnPhone</key>
+    <true/>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>$(DEVELOPMENT_LANGUAGE)</string>
+    <key>CFBundleDisplayName</key>
+    <string>Estuaire Achat</string>
+    <key>CFBundleExecutable</key>
+    <string>$(EXECUTABLE_NAME)</string>
+    <key>CFBundleIdentifier</key>
+    <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>Estuaire Achat</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>$(FLUTTER_BUILD_NAME)</string>
+    <key>CFBundleSignature</key>
+    <string>????</string>
+    <key>CFBundleURLTypes</key>
+    <array>
+      <dict>
+        <key>CFBundleURLSchemes</key>
+        <array>
+          <string>com.googleusercontent.apps.551163382335-qbm5mbr5ngpdg5sqbegoblq8au68bqc8</string>
+        </array>
+      </dict>
+      <dict>
+        <key>CFBundleURLSchemes</key>
+        <array>
+          <string>com.ngoma.ngoma</string>
+        </array>
+      </dict>
+    </array>
+    <key>CFBundleVersion</key>
+    <string>$(FLUTTER_BUILD_NUMBER)</string>
+    <key>FirebaseAppDelegateProxyEnabled</key>
+    <false/>
+    <key>FirebaseAutomaticScreenReportingEnabled</key>
+    <true/>
+    <key>GIDClientID</key>
+    <string>551163382335-qbm5mbr5ngpdg5sqbegoblq8au68bqc8.apps.googleusercontent.com</string>
+    <key>LSApplicationQueriesSchemes</key>
+    <array>
+      <string>googlechrome</string>
+      <string>safari</string>
+      <string>mailto</string>
+      <string>tel</string>
+      <string>sms</string>
+      <string>whatsapp</string>
+      <string>facebook</string>
+      <string>fb</string>
+      <string>instagram</string>
+      <string>twitter</string>
+      <string>linkedin</string>
+      <string>youtube</string>
+      <string>vnd.youtube</string>
+      <string>comgooglemaps</string>
+      <string>googlechromes</string>
+      <string>facebook-messenger</string>
+      <string>fb-messenger</string>
+    </array>
+    <key>LSRequiresIPhoneOS</key>
+    <true/>
+    <key>MinimumOSVersion</key>
+    <string>12.0</string>
+    <key>NSAppTransportSecurity</key>
+    <dict>
+      <key>NSAllowsArbitraryLoads</key>
+      <true/>
+      <key>NSAllowsArbitraryLoadsInWebContent</key>
+      <true/>
+    </dict>
+    <key>NSCameraUsageDescription</key>
+    <string>Cette application utilise la caméra pour prendre des photos de produits.</string>
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>Cette application a besoin de votre localisation pour afficher les produits à proximité et améliorer votre expérience d'achat.</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Cette application utilise le microphone pour enregistrer des messages audio.</string>
+    <key>NSPhotoLibraryAddUsageDescription</key>
+    <string>Cette application peut sauvegarder des images dans votre galerie photo.</string>
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>Cette application accède à votre galerie photo pour sélectionner des images de produits.</string>
+    <key>NSUserNotificationUsageDescription</key>
+    <string>Cette application envoie des notifications pour vous informer des nouveaux produits et messages.</string>
+    <key>UIApplicationSupportsIndirectInputEvents</key>
+    <true/>
+    <key>UILaunchStoryboardName</key>
+    <string>LaunchScreen</string>
+    <key>UIMainStoryboardFile</key>
+    <string>Main</string>
+    <key>UIStatusBarHidden</key>
+    <false/>
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+      <string>UIInterfaceOrientationPortrait</string>
+      <string>UIInterfaceOrientationLandscapeLeft</string>
+      <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+    <key>UISupportedInterfaceOrientations~ipad</key>
+    <array>
+      <string>UIInterfaceOrientationPortrait</string>
+      <string>UIInterfaceOrientationPortraitUpsideDown</string>
+      <string>UIInterfaceOrientationLandscapeLeft</string>
+      <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+    <key>UIViewControllerBasedStatusBarAppearance</key>
+    <false/>
+  </dict>
+</plist>
